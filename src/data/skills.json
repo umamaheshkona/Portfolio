@@ -1,0 +1,38 @@
+[
+    {
+      "title": "HTML",
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739006799/html_n9tmqn.png"
+    },
+    {
+      "title": "CSS",
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739006798/css_edp0xm.png"
+    },
+    {
+      "title": "React",
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739006799/react_kwwgrf.png"
+    },
+    {
+      "title": "NodeJs",
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739006800/node_mzgqmq.png"
+    },
+    {
+      "title": "ExpressJs",
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/w_1000,c_fill,ar_1:1,g_auto,r_max,bo_5px_solid_red,b_rgb:262c35/v1739089593/images_l3gob9.png"
+    },
+    {
+      "title": "MySql",
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739009840/MySql_qun4pw.png"
+    },
+    {
+      "title": "MongoDB",
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739006798/mongodb_nsaagl.png"
+    },
+    {
+      "title": "Python",
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739089046/Python-logo-notext.svg_dyncj0.png"
+    },
+    {
+      "title": "Java",
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739090594/download_ftj3wo.png"
+    }
+]

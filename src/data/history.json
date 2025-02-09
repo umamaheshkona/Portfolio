@@ -1,0 +1,29 @@
+[
+    {
+      "role": "Subject Matter Expert",
+      "organisation": "Chegg",
+      "startDate": "Sept, 2022",
+      "endDate": "Present",
+      "experiences": ["Worked as a Computer science tutor", "Having CF-Score 93%"],
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739089862/images_1_qfxcqt.png"
+    },
+    {
+      "role": "Math Tutor",
+      "organisation": "Course Hero",
+      "startDate": "Aug, 2023",
+      "endDate": "Jun, 2024",
+      "experiences": ["Worked as a math tutor", "Maintained helpful rate of 83%"],
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739089943/unnamed_pgmfst.jpg"
+    },
+    {
+      "role": "WD Intern",
+      "organisation": "Bharat Intern",
+      "startDate": "Mar, 2023",
+      "endDate": "Apr, 2023",
+      "experiences": [
+        "Temperature Converter Using Js",
+        "40% increase in user interactions"
+      ],
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739090446/gdvljgmtcbsiglzxd0oe_n0dwiz.png"
+    }
+  ]
