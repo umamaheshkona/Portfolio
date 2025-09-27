@@ -1,13 +1,5 @@
 [
     {
-      "title": "Sleep apnea Detection",
-      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739025687/project_xkafd6.png",
-      "description": "This is a project made to learn the latest languages by building an app.",
-      "skills": ["React", "Express", "Node"],
-      "demo": "",
-      "source": ""
-    },
-    {
       "title": "Weather Application",
       "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739092066/weather_forecasting_powerpoint_ppt_template_bundles_slide01_tihx78.jpg",
       "description": "This is a project made to learn the latest languages by building an app.",
@@ -20,6 +12,14 @@
       "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739091021/Screenshot_2025-02-09_141946_gsxpuv.png",
       "description": "This is a project made to learn the latest languages by building an app.",
       "skills": ["React", "HTML", "CSS","JavaScript"],
+      "demo": "",
+      "source": ""
+    },
+    {
+      "title": "Sleep apnea Detection",
+      "imageSrc": "https://res.cloudinary.com/ddgfwbc69/image/upload/v1739025687/project_xkafd6.png",
+      "description": "This is a project made to learn the latest languages by building an app.",
+      "skills": ["Deeplearning", "Python"],
       "demo": "",
       "source": ""
     }
